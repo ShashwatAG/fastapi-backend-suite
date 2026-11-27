@@ -1,0 +1,13 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      PATIENTS_FILE: /app/data/patients.json
+      MODEL_PATH: /app/artifacts/insurance_premium_model.pkl
+    volumes:
+      - patient_data:/app/data
+
+volumes:
+  patient_data:

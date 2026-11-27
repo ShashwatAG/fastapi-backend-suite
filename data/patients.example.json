@@ -1,0 +1,18 @@
+{
+  "DEMO-001": {
+    "name": "Sample Patient One",
+    "city": "Noida",
+    "age": 28,
+    "gender": "female",
+    "height": 1.65,
+    "weight": 62.0
+  },
+  "DEMO-002": {
+    "name": "Sample Patient Two",
+    "city": "Pune",
+    "age": 35,
+    "gender": "male",
+    "height": 1.75,
+    "weight": 78.0
+  }
+}
