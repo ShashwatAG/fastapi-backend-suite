@@ -47,8 +47,8 @@ Use Python 3.11 or newer.
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/fastapi-backend-projects.git
-cd fastapi-backend-projects
+git clone https://github.com/ShashwatAG/fastapi-backend-suite.git
+cd fastapi-backend-suite
 ```
 
 ### 2. Create a virtual environment
